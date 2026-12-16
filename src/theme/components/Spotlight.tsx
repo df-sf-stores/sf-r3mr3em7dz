@@ -1,4 +1,4 @@
-import { Image, Link, useListing, useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, useListing, useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { Ornament } from './Ornament'
 import { ProductCard } from './ProductCard'
 import { cx } from './cx'
